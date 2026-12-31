@@ -6,11 +6,53 @@
     <title>Pistou — La Grande Fugue</title>
     <style>body{background:#231931;margin:0}#game{height:100dvh}canvas{image-rendering:pixelated}aside{color:ivory;background:#20233bef;border-radius:8px;max-height:calc(100dvh - 48px);padding:16px;font:14px monospace;position:fixed;top:8px;right:8px;overflow:auto}label{margin-top:10px;display:block}output{float:right;color:#ffe580}input{accent-color:#ffe580;width:220px;display:block}button{cursor:pointer;margin-top:12px}</style>
     <style>#cour{color:#ffedbe;background:#1b142cea;border:1px solid #e8c58888;border-radius:4px;padding:.55em .9em;font:700 clamp(11px,1vw,17px) monospace;text-decoration:none;position:fixed;top:1.5vh;right:1.5vw}#cour:hover{background:#523440}body:has(aside:not([hidden])) #cour{display:none}</style>
-    <script type="module" crossorigin src="./assets/index-Bni-Nnr7.js"></script>
+    <script type="module" crossorigin src="./assets/index-BbIAdLRX.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/animations-BF1bJHAv.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-buRTj_Ux.css">
   </head>
   <body>
     <main id="game" aria-label="Pistou — La Grande Fugue"></main>
+    <section id="home" aria-label="Pistou — La Grande Fugue">
+      <svg viewBox="0 0 1672 941" aria-hidden="true">
+        <path
+          class="ear second"
+          d="M1209 268Q1225 222 1239 269L1229 262Z"
+          fill="#af4924"
+          stroke="#712226"
+          stroke-width="4"
+        />
+        <g class="ear">
+          <path
+            d="M1233 273Q1266 213 1265 290L1254 281Z"
+            fill="#e7712e"
+            stroke="#51162a"
+            stroke-width="5"
+          />
+          <path d="M1242 274L1258 255L1256 280Z" fill="#ffdd9b" />
+        </g>
+        <g class="flight">
+          <g class="wing" stroke="#361c44" stroke-width="4" fill="#ffb02c">
+            <path d="M0 0Q-48 -6 -30 -38Q-17 -45 0 -7Q22 -45 30 -32Q46 -9 0 0" />
+            <path d="M0 0Q-27 21 -20 -6L0 -9L21 -6Q24 21 0 0" fill="#fc6026" />
+          </g>
+        </g>
+      </svg>
+      <nav aria-label="Accueil"><span class="loading">Chargement…</span></nav>
+    </section>
+    <div id="actions" hidden></div>
+    <button id="pauseGame" aria-label="Pause">Ⅱ</button>
+    <div id="touch">
+      <div>
+        <button data-action="left" aria-label="Gauche">◀</button>
+        <button data-action="right" aria-label="Droite">▶</button>
+        <button data-action="dive" aria-label="Se baisser ou plonger">↓</button>
+      </div>
+      <div>
+        <button data-action="bark" aria-label="Aboyer">Waf</button>
+        <button data-action="dash" aria-label="Dash">»</button>
+        <button data-action="jump" aria-label="Sauter">↑</button>
+      </div>
+    </div>
     <a id="cour" href="./cour.html">Cour de nuit ↗</a>
   </body>
 </html>
